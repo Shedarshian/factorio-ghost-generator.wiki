@@ -1,3 +1,3 @@
-[Introduction in English](url)
+[Introduction in English](english)
 
-[中文介绍](url)
+[中文介绍](chinese)
